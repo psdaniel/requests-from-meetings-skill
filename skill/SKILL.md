@@ -13,12 +13,16 @@ This skill is **self-improving**: when a recipe here proves wrong or a better on
 
 ## First run in a repository
 
-Meeting records live in the project, not in this skill. The first time this skill runs in a repository, create `requests-from-meetings/` and copy the shared files out of the installed skill:
+Meeting records live in the project, not in this skill. The first time this skill runs in a repository, create `requests-from-meetings/` and copy the shared files out of the installed skill — run it from the root of the worktree the meeting will ship from, since the destination is relative:
 
 ```bash
+set -euo pipefail
 mkdir -p requests-from-meetings
-cp -R .claude/skills/requests-from-meetings/requests-from-meetings/. requests-from-meetings/
+cp -R "${CLAUDE_SKILL_DIR}/requests-from-meetings/." requests-from-meetings/
+test -f requests-from-meetings/verify.py
 ```
+
+`${CLAUDE_SKILL_DIR}` is this file's own directory, whatever the install level: resolve it, never assume a location.
 
 That lands `verify.py`, `assets/style.css`, a starter `stakeholders.md`, and the rollup `index.html` — which reads well with zero meetings parsed. Add `/requests-from-meetings/config.local.json` to the repo's `.gitignore`, and set the project's name where the rollup's placeholder copy asks for it.
 
