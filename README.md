@@ -22,13 +22,33 @@ says it was said. A clean run is the ship gate.
 
 ## Installing the skill
 
-Copy the `skill/` directory into the consuming project as
-`.claude/skills/requests-from-meetings/`:
+`skill/` is the skill. Copy it in as `requests-from-meetings/` under whichever
+skills directory it should live in, replacing any earlier copy rather than
+merging into it. Pick one destination:
 
 ```sh
+# The project: committed with the repo, for everyone who clones it
 rm -rf /path/to/project/.claude/skills/requests-from-meetings
+mkdir -p /path/to/project/.claude/skills
 cp -R skill /path/to/project/.claude/skills/requests-from-meetings
+
+# The reader: every project they open
+rm -rf ~/.claude/skills/requests-from-meetings
+mkdir -p ~/.claude/skills
+cp -R skill ~/.claude/skills/requests-from-meetings
+
+# A plugin: shipped in the plugin's own skills directory
+rm -rf /path/to/plugin/skills/requests-from-meetings
+mkdir -p /path/to/plugin/skills
+cp -R skill /path/to/plugin/skills/requests-from-meetings
 ```
+
+The first-run copy behaves identically from all three: the skill reads its own
+location from `${CLAUDE_SKILL_DIR}` and finds its files wherever it was installed
+from. Two things do follow the choice. A plugin namespaces the invocation as
+`<plugin>:requests-from-meetings`. And a lesson the method learns is edited into
+`SKILL.md` in the meeting's own PR only when the skill lives inside the consuming
+repo — from the other two it is carried upstream instead.
 
 `skill/requests-from-meetings/` is the consuming-repo half. The first time the
 skill runs in a project it copies that folder in as `requests-from-meetings/` —
