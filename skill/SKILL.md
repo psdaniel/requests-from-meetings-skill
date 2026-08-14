@@ -9,7 +9,7 @@ We record every feature request presented in meetings with the utmost precision 
 
 **Requests are records, not commitments.** Nothing in these documents implies we will build what was asked. Shaping work from requests is a separate, future skill. Every document states this plainly.
 
-This skill is **self-improving**: when a recipe here proves wrong or a better one emerges (a different scene threshold, a better crop, a sharper document structure), update this file in the same PR as the meeting that taught the lesson.
+This skill is **self-improving**: when a recipe here proves wrong or a better one emerges, the lesson is filed by kind. What binds one repo goes in that repo's `requests-from-meetings/project-principles.md`, created there if it does not exist yet; what would be wrong in any repo (a different scene threshold, a better crop, a sharper document structure) belongs in this file — edited in the same PR as the meeting that taught it when the skill lives inside the repo, carried upstream to `github.com/seasonedcc/requests-from-meetings-skill` when it does not, and named in that meeting's PR body either way.
 
 ## First run in a repository
 
@@ -335,4 +335,4 @@ The notes' sha256 is what makes the pending diff exact — and every transcript'
 
 ## Shipping
 
-One PR per meeting, built in an isolated worktree. PR title like "Record feature requests from the 2026-07-27 Software Review meeting", body written for an external reader, with the verifier's summary line in it. Gates: a clean `verify.py` run, a clean audit with its findings fixed (see *Audit before shipping*), and whatever checks the consuming repo runs on every PR. `project-principles.md` is where a repo pins the rest of its shipping mechanics — how a worktree is provisioned, how branches are named, and which of the repo's own definition-of-done rules apply to content-only PRs.
+One PR per meeting, built in an isolated worktree. PR title like "Record feature requests from the 2026-07-27 Software Review meeting", body written for an external reader, with the verifier's summary line in it and any lesson the meeting taught (see *self-improving*, at the top). Gates: a clean `verify.py` run, a clean audit with its findings fixed (see *Audit before shipping*), and whatever checks the consuming repo runs on every PR. `project-principles.md` is where a repo pins the rest of its shipping mechanics — how a worktree is provisioned, how branches are named, and which of the repo's own definition-of-done rules apply to content-only PRs.
