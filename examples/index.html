@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Requests from meetings — Editorial Faro</title>
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="doc-header">
+        <p class="eyebrow">Editorial Faro</p>
+        <h1>Requests from meetings</h1>
+        <p class="lede">
+          A precise record of every feature request presented in a meeting —
+          what was asked, by whom, and what was on screen at the time — so that
+          months later, someone who wasn't in the room understands it exactly.
+        </p>
+        <p class="disclaimer">
+          <strong>These are records, not commitments.</strong> Nothing here
+          means we will build what was asked. Deciding what to build, and
+          shaping it, happens elsewhere. This whole folder is also a
+          <strong>fictional example</strong>: Editorial Faro, its people, and
+          every quote are invented to show the output the
+          <code>requests-from-meetings</code> skill produces; the frames are
+          real screenshots of the Spanish Wikipedia.
+        </p>
+      </header>
+
+      <section class="section">
+        <h2>Parsed meetings</h2>
+        <ul class="meetings">
+          <li>
+            <a href="2026-05-19-catalog-review/index.html">
+              <span class="when">May 19, 2026</span>
+              <span class="what">
+                <span class="title">Catalog Review</span>
+                <span class="summary"
+                  >Rights day — the translation-rights sheet whose top row is
+                  the next expiry, the Wikipedia language count Rocío reads as
+                  which rights are sold, and the quarterly royalty copy-paste,
+                  closed by Lucía's one-page-per-work dream.</span
+                >
+              </span>
+              <span class="count">5 entries</span>
+            </a>
+          </li>
+          <li>
+            <a href="2026-05-12-catalog-review/index.html">
+              <span class="when">May 12, 2026</span>
+              <span class="what">
+                <span class="title">Catalog Review</span>
+                <span class="summary"
+                  >Lucía registers a reissue end to end — author data retyped
+                  from Wikipedia field by field, three records for one García,
+                  and the intake form that forgets everything when the session
+                  expires.</span
+                >
+              </span>
+              <span class="count">5 entries</span>
+            </a>
+          </li>
+        </ul>
+        <p class="note">
+          Each page opens with the conversation's arc, then gives one entry per
+          request, pain point, or demonstrated workflow, tied to the moment it
+          happened and quoted in the speaker's own words with an English
+          translation alongside.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>How a meeting gets here</h2>
+        <ol class="steps">
+          <li>
+            <strong>Point at the recordings.</strong> Meeting recordings and
+            transcripts live outside this repository, in a folder on the
+            reader's own machine. Its path goes in
+            <code>requests-from-meetings/config.local.json</code>, which is not
+            committed.
+          </li>
+          <li>
+            <strong>Ask for a parse.</strong> Running
+            <code>/requests-from-meetings</code> with no arguments compares
+            that folder against what is already here and reports which meetings
+            are still pending. Naming a meeting parses it.
+          </li>
+          <li>
+            <strong>Read the transcript, then the screen.</strong> Every
+            request-bearing passage is matched to the moment in the recording
+            it came from, so the document can show what was actually being
+            pointed at — not only what was said.
+          </li>
+          <li>
+            <strong>Ship it as its own page.</strong> Each meeting arrives in
+            its own pull request, adds its folder here, and links itself from
+            this list.
+          </li>
+        </ol>
+        <p class="note">
+          The full method lives in the
+          <code>requests-from-meetings</code> skill, in
+          <code>.claude/skills/requests-from-meetings/SKILL.md</code>.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>Reference</h2>
+        <ul class="assets">
+          <li>
+            <a href="stakeholders.md"
+              ><span class="ext">MD</span> Stakeholders — who appears in these
+              meetings</a
+            >
+          </li>
+        </ul>
+        <p class="note">
+          Spreadsheets and PDFs demonstrated in a meeting are copied into
+          <code>assets/</code> once and shared by every meeting that references
+          them; these two meetings referenced none. Recordings are never
+          committed.
+        </p>
+      </section>
+
+      <footer class="doc-footer">
+        <span>Editorial Faro · Requests from meetings</span>
+        <span>Records of what was asked, not commitments to build.</span>
+        <span
+          >Fictional example · frames are screenshots of es.wikipedia.org,
+          article text CC BY-SA 4.0.</span
+        >
+      </footer>
+    </div>
+  </body>
+</html>

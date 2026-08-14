@@ -36,6 +36,23 @@ the verifier, the shared stylesheet, a starter stakeholders file, and a rollup
 index that reads well with zero meetings parsed. Meeting pages accumulate
 beside them, one folder per meeting, one PR per meeting.
 
+## A worked example
+
+`examples/` is a fictional consuming repo's `requests-from-meetings/` folder with two
+meetings parsed: Editorial Faro, a small Mexico City publisher reviewing its catalog
+tool. The publisher, its people, and every quote are invented; the frames are real
+screenshots of the Spanish Wikipedia (article text CC BY-SA 4.0), standing in for
+whatever a meeting's shared screen would show. Between them the two pages exercise
+most of the doctrine: the three entry labels, verbatim Spanish quotes with English
+translations, transcription mangles resolved in brackets, annotated frames with rings,
+badges and chips, the fixed five-point *Reading this record* note, a
+speaker-conflation caveat, an orphan recording part, and a cross-meeting link.
+
+Browse the hosted copy — [the rollup](https://seasonedcc.github.io/requests-from-meetings-skill/examples/),
+[May 12](https://seasonedcc.github.io/requests-from-meetings-skill/examples/2026-05-12-catalog-review/),
+[May 19](https://seasonedcc.github.io/requests-from-meetings-skill/examples/2026-05-19-catalog-review/) —
+or open `examples/index.html` locally.
+
 ## Project principles
 
 The skill stays free of house doctrine. Anything a repo needs to settle once —

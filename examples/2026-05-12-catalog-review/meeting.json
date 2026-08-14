@@ -1,0 +1,53 @@
+{
+  "note": "Fictional example. Editorial Faro, its people, and these source files are invented to show the output the requests-from-meetings skill produces; the sha256 values are placeholders because no source files exist.",
+  "title": "Catalog Review",
+  "date": "2026-05-12",
+  "sourcePrefix": "Catalog Review - 2026_05_12 10_02 CST",
+  "status": "parsed",
+  "parsedAt": "2026-05-13",
+  "sources": [
+    {
+      "file": "Catalog Review - 2026_05_12 10_02 CST - Notes by Gemini.md",
+      "role": "transcript",
+      "sha256": "…"
+    },
+    {
+      "file": "Catalog Review - 2026_05_12 10_02 CST - Recording.mp4",
+      "role": "recording",
+      "bytes": 5214880,
+      "durationSeconds": 41.6,
+      "timelineOffsetSeconds": -41.6,
+      "note": "A first, aborted recording that ends where the transcript begins, so its offset is negative. Watched end to end: the Spanish Wikipedia main page in Lucía's share while participants join; nobody speaks."
+    },
+    {
+      "file": "Catalog Review - 2026_05_12 10_02 CST - Recording 2.mp4",
+      "role": "recording",
+      "bytes": 206743552,
+      "durationSeconds": 1664.2,
+      "timelineOffsetSeconds": 0,
+      "calibration": "Session-end marker matched this part's duration; confirmed on the macOS menu-bar clock in the share at 00:00:06 and 00:27:12."
+    },
+    {
+      "file": "Catalog Review - 2026_05_12 10_02 CST - Recording.vtt",
+      "role": "whisper",
+      "transcribes": "Catalog Review - 2026_05_12 10_02 CST - Recording.mp4",
+      "model": "ggml-large-v3",
+      "modelSha256": "64d182b4…3594d1e2",
+      "language": "es",
+      "decode": "default",
+      "sha256": "…"
+    },
+    {
+      "file": "Catalog Review - 2026_05_12 10_02 CST - Recording 2.vtt",
+      "role": "whisper",
+      "transcribes": "Catalog Review - 2026_05_12 10_02 CST - Recording 2.mp4",
+      "model": "ggml-large-v3",
+      "modelSha256": "64d182b4…3594d1e2",
+      "language": "es",
+      "decode": "default",
+      "sha256": "…"
+    }
+  ],
+  "speakers": ["Lucía Navarro", "Tomás Ibáñez"],
+  "entryCount": 5
+}

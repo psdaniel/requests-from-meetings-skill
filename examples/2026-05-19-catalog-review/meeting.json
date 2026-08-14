@@ -1,0 +1,35 @@
+{
+  "note": "Fictional example. Editorial Faro, its people, and these source files are invented to show the output the requests-from-meetings skill produces; the sha256 values are placeholders because no source files exist.",
+  "title": "Catalog Review",
+  "date": "2026-05-19",
+  "sourcePrefix": "Catalog Review - 2026_05_19 10_04 CST",
+  "status": "parsed",
+  "parsedAt": "2026-05-20",
+  "sources": [
+    {
+      "file": "Catalog Review - 2026_05_19 10_04 CST - Notes by Gemini.md",
+      "role": "transcript",
+      "sha256": "…"
+    },
+    {
+      "file": "Catalog Review - 2026_05_19 10_04 CST - Recording.mp4",
+      "role": "recording",
+      "bytes": 247812096,
+      "durationSeconds": 1990.4,
+      "timelineOffsetSeconds": 0,
+      "calibration": "Session-end marker matched this part's duration; confirmed on the macOS menu-bar clock in the share at 00:00:09 and 00:31:47."
+    },
+    {
+      "file": "Catalog Review - 2026_05_19 10_04 CST - Recording.vtt",
+      "role": "whisper",
+      "transcribes": "Catalog Review - 2026_05_19 10_04 CST - Recording.mp4",
+      "model": "ggml-large-v3",
+      "modelSha256": "64d182b4…3594d1e2",
+      "language": "es",
+      "decode": "vad",
+      "sha256": "…"
+    }
+  ],
+  "speakers": ["Rocío Fuentes", "Lucía Navarro", "Tomás Ibáñez"],
+  "entryCount": 5
+}
